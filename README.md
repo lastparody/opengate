@@ -7,7 +7,7 @@
 </p><br>
 
 <p align="center">
-  <a href="https://ozkantanrikulu.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Powered%20by-ÖZKAN%20TANRIKULU-7c3aed?style=plastic" alt="Powered by ÖZKAN TANRIKULU"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/version-1.1-e94560?style=plastic" alt="Version"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/Windows-10%2F11-0078d7?style=plastic&logo=windows" alt="Windows"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/macOS-14.0+%20Apple%20Silicon-000000?style=plastic&logo=apple&logoColor=white" alt="macOS"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Proprietary-9b59b6?style=plastic" alt="License"></a>
+  <a href="https://ozkantanrikulu.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Powered%20by-ÖZKAN%20TANRIKULU-7c3aed?style=plastic" alt="Powered by ÖZKAN TANRIKULU"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/version-1.2-e94560?style=plastic" alt="Version"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/Windows-10%2F11-0078d7?style=plastic&logo=windows" alt="Windows"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/macOS-14.0+%20Apple%20Silicon-000000?style=plastic&logo=apple&logoColor=white" alt="macOS"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/Android-7.0+-3DDC84?style=plastic&logo=android&logoColor=white" alt="Android"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Proprietary-9b59b6?style=plastic" alt="License"></a>
 </p>
 
 <p align="center">
@@ -18,9 +18,9 @@
 
 ## OpenGate Nedir?
 
-**OpenGate**, internet servis sağlayıcılarının ve kısıtlayıcı ortak ağların uyguladığı DPI tabanlı derin paket inceleme engellerini ve DNS sansürünü aşmak için geliştirilmiş, **Windows** ve **macOS** üzerinde yerel olarak çalışan yüksek performanslı bir masaüstü uygulamasıdır.
+**OpenGate**, internet servis sağlayıcılarının ve kısıtlayıcı ortak ağların uyguladığı DPI tabanlı derin paket inceleme engellerini ve DNS sansürünü aşmak için geliştirilmiş; **Windows**, **macOS** ve **Android** üzerinde yerel olarak çalışan yüksek performanslı bir DPI atlatma uygulamasıdır.
 
-Klasik VPN servislerinin aksine trafiğinizi uzak bir sunucuya göndermez; tüm işlemleri doğrudan kendi bilgisayarınızda çalışan hafif Go çekirdeği üzerinde gerçekleştirir. Bu sayede **hız kaybı yaşatmaz, ping yükseltmez, çekirdek sürücüsü veya yönetici izni gerektirmez** ve teknik bilgiye ihtiyaç duymadan tek butonla çalışır.
+Klasik VPN servislerinin aksine trafiğinizi uzak bir sunucuya göndermez; tüm işlemleri doğrudan kendi cihazınızda çalışan hafif Go çekirdeği üzerinde gerçekleştirir. Bu sayede **hız kaybı yaşatmaz, ping yükseltmez, çekirdek sürücüsü, root veya yönetici izni gerektirmez** ve teknik bilgiye ihtiyaç duymadan tek butonla çalışır.
 
 ---
 
@@ -29,10 +29,11 @@ Klasik VPN servislerinin aksine trafiğinizi uzak bir sunucuya göndermez; tüm 
 - **HTTPS ve HTTP İçin Çok Katmanlı DPI Atlatma** — Akıllı paket ve kayıt parçalama yöntemleriyle hem şifreli HTTPS hem de standart HTTP bağlantılarındaki alan adı engellerini kaynağında etkisiz hale getirir.
 - **Site Bazlı Akıllı Önbellek** — Her site için en hızlı çalışan bağlantı yöntemini otomatik olarak bulup hatırlar; sonraki sekme açılışlarında bekleme yaratmaz.
 - **Engel Tanımayan DNS-over-HTTPS** — DNS sorgularını HTTPS üzerinden şifreler. Kafe, otel veya kampüs gibi ortak Wi-Fi ağlarında belirli DNS sunucuları engellenmiş olsa bile şifreli bağlantıyı bozmadan çalışan güvenli DNS sağlayıcısına otomatik geçiş yapar.
-- **Sürücüsüz ve Güvenli Mimari** — Bilgisayarınıza sanal ağ kartı veya çekirdek sürücüsü kurmaz; oyunların anti-cheat koruma sistemleriyle çakışmaz.
+- **Sürücüsüz ve Root Gerektirmeyen Mimari** — Masaüstünde sanal ağ kartı veya çekirdek sürücüsü kurmadan çalışır ve oyunların anti-cheat koruma sistemleriyle çakışmaz; Android'de ise root iznine ihtiyaç duymadan yerel tünel üzerinden çalışır.
+- **İzole ve Düşük Güçlü Mobil Yapı** — Android sürümünde arayüz ve bypass çekirdeği iki ayrı sistem süreci olarak çalışır. Uygulama son uygulamalardan kapatıldığında arayüz bellekten tamamen düşerken arka planda yalnızca yalın çekirdek çalışmaya devam eder; Hızlı Ayarlar panelinden uygulamayı açmadan tek dokunuşla yönetilebilir.
 - **İstisnalar** — Bankacılık siteleri, kurum içi adresler veya seçtiğiniz alan adı ve IP adreslerini filtreleme dışı bırakarak doğrudan yerel ağınız üzerinden geçirmenizi sağlar.
-- **Kesintisiz Ağ Takibi ve Otomatik Kurtarma** — Mevcut proxy ayarlarınızı yedekleyip çıkışta eski haline döndürür. Uygulama beklenmedik şekilde kapansa bile koruma mekanizması internet ayarlarınızı otomatik onarır; Wi-Fi, Hotspot ve uyku/uyanma geçişlerine anında uyum sağlar.
-- **Proxy Yayın İstasyonu** — Bilgisayarınızı yerel bir geçiş noktasına dönüştürerek aynı Wi-Fi ağındaki telefon, tablet, akıllı TV veya konsolların da korumadan yararlanmasını sağlar.
+- **Kesintisiz Ağ Takibi ve Otomatik Kurtarma** — Masaüstünde mevcut proxy ayarlarınızı yedekleyip çıkışta eski haline döndürür ve beklenmedik kapanmalarda ayarlarınızı otomatik onarır; tüm platformlarda Wi-Fi, mobil veri, Hotspot ve uyku/uyanma geçişlerine anında uyum sağlar.
+- **Proxy Yayın İstasyonu** — Cihazınızı yerel bir geçiş noktasına dönüştürerek aynı Wi-Fi ağındaki telefon, tablet, bilgisayar, akıllı TV veya konsolların da korumadan yararlanmasını sağlar.
 - **Çoklu Dil Desteği** — Türkçe, İngilizce, Almanca, Fransızca ve İspanyolca arayüz desteği sunar.
 
 ---
@@ -43,9 +44,9 @@ OpenGate, arka planda varlığını hissettirmeyecek kadar düşük kaynak tüke
 
 | Metrik | Değer |
 |--------|-------|
-| Boşta CPU Kullanımı | <%0,1 |
-| Bellek Yönetimi | Şişme yapmayan sabit ve sınırlı önbellek |
-| Pil Etkisi | Minimal, olay odaklı uyku mimarisi |
+| Boşta CPU Kullanımı | Masaüstünde `<%0,1`, Android arka plan çekirdeğinde `%0,0` |
+| Bellek Yönetimi | Masaüstünde sabit ve sınırlı önbellek; Android çekirdeğinde `~27,8 MB` toplam bellek ve `0 KB` grafik yükü |
+| Pil Etkisi | Minimal, sıfır periyodik taramalı ve wakelock gerektirmeyen olay odaklı uyku mimarisi |
 | İndirme ve Yayın Hızı | Bant genişliği kısıtlaması olmadan tam hat hızı |
 | İlk Bağlantı Kurulumu | Yalnızca ilk el sıkışmada +10–100 ms |
 
@@ -67,6 +68,14 @@ OpenGate, Apple tarafından güvenlik taramalarından geçirilmiş ve onaylanmı
 1. En güncel Windows kurulum dosyasını [Releases](https://github.com/lastparody/opengate/releases) sayfasından indirin.
 2. İndirdiğiniz kurulum sihirbazını çalıştırın ve ekrandaki adımları tamamlayın.
 3. Masaüstü kısayolundan veya Başlat menüsünden OpenGate'i açarak hemen kullanmaya başlayın.
+
+### Android
+OpenGate Android, Android 7.0 ve üzeri tüm sürümleri destekler.
+
+1. En güncel **OpenGate-v1.2-android.apk** dosyasını [Releases](https://github.com/lastparody/opengate/releases) sayfasından indirin.
+2. İndirdiğiniz `.apk` dosyasına dokunun; gerekirse cihaz ayarlarından kurulum izni verin.
+3. OpenGate'i açıp ana ekrandaki kalkan butonuna dokunun.
+
 ---
 
 ## Kullanım
@@ -75,6 +84,7 @@ OpenGate, Apple tarafından güvenlik taramalarından geçirilmiş ve onaylanmı
 2. Korumayı başlatmak için ana ekrandaki **kalkan simgesine** tıklayın.
 3. Simge yeşil renge döndüğünde güvenli DNS ve DPI koruması aktif hale gelmiştir.
 4. Kapatmak istediğinizde tekrar kalkan simgesine tıklamanız yeterlidir; tüm ağ ayarlarınız otomatik olarak eski haline döner.
+5. Android'de üst kontrol merkezindeki **Hızlı Ayarlar** kutucuğunu ekleyerek uygulamayı açmadan korumayı tek dokunuşla açıp kapatabilirsiniz.
 
 ---
 
@@ -82,16 +92,18 @@ OpenGate, Apple tarafından güvenlik taramalarından geçirilmiş ve onaylanmı
 
 | Ayar | Açıklama |
 |------|----------|
-| **Yerel Ağ Geçidi** | Bypass çekirdeğinin dinlediği yerel IP adresi, varsayılan `127.0.0.1` |
+| **Yerel Ağ Geçidi** | Bypass çekirdeğinin dinlediği yerel IP adresi, varsayılan `127.0.0.1` — masaüstü sürümlerinde düzenlenebilir |
 | **Bağlantı Portu** | Yerel bağlantı portu, varsayılan `9090` |
-| **Güvenli DNS DoH** | DNS sorgularını HTTPS üzerinden şifreler; varsayılan Cloudflare DoH ile birlikte hazır sağlayıcı listesi ve özel adres desteği sunar |
+| **Güvenli DNS DoH** | DNS sorgularını HTTPS üzerinden şifreler; varsayılan Cloudflare DoH ile birlikte 75'in üzerinde hazır sağlayıcı ve özel adres desteği sunar |
 | **DNS Adresi** | Standart DNS modunda kullanılacak sunucu adresi, varsayılan `8.8.8.8` |
 | **IPv4 Öncelikli Erişim** | Maksimum bağlantı kararlılığı için DNS çözümlemesini IPv4 üzerine sabitler |
 | **Ağ Kapsam Modu** | Otomatik sistem geneli **Tüm Ağ** veya manuel **Uygulama Bazlı** çalışma modu |
 | **İstisnalar** | Belirlediğiniz site ve IP adreslerini OpenGate dışına alarak doğrudan geçirir |
-| **Proxy Yayın İstasyonu** | Korumayı aynı yerel ağdaki telefon, tablet, televizyon ve konsollarla paylaşır |
-| **Oturum Açıldığında Başlat** | Bilgisayar açıldığında OpenGate'i otomatik başlatır |
-| **Açılışta Etkinleştir** | Uygulama açıldığında korumayı otomatik olarak devreye alır |
+| **Proxy Yayın İstasyonu** | Korumayı aynı yerel ağdaki telefon, tablet, bilgisayar, televizyon ve konsollarla paylaşır |
+| **Oturum Açıldığında Başlat** | Masaüstünde bilgisayar açıldığında OpenGate'i otomatik başlatır |
+| **Açılışta Etkinleştir** | Uygulama veya cihaz açıldığında korumayı otomatik olarak devreye alır |
+| **Durum Çubuğu Bildirimi** | Android'de koruma aktifken üst bildirim çubuğundaki durum satırının görünürlüğünü kontrol eder |
+| **Pil Optimizasyonu İstisnası** | Android'de sistem güç yönetiminin arka plandaki bypass çekirdeğini sonlandırmasını engellemek için cihaz pil ayarını açar |
 
 ---
 
@@ -100,8 +112,11 @@ OpenGate, Apple tarafından güvenlik taramalarından geçirilmiş ve onaylanmı
 **❓ OpenGate bir VPN midir, internetimi yavaşlatır mı?**
 - Hayır, OpenGate bir VPN değildir. Trafiğinizi başka bir ülkedeki sunucular üzerinden dolaştırmaz; doğrudan kendi bağlantınız üzerinden çalışır. Bu nedenle indirme hızınız düşmez ve bant genişliğiniz kısıtlanmaz.
 
-**❓ Bilgisayarımın şarjını veya işlemcisini yorar mı?**
-- Hayır. Arka plandaki çekirdek tamamen olay odaklı çalışır; veri akışı yokken işlemci tüketimi **%0,01**'in altına iner ve bellek kullanımı otomatik olarak sınırlandırılır.
+**❓ Android sürümü neden ilk açılışta sistemden VPN izni istiyor?**
+- OpenGate bir VPN servisi değildir; trafiğinizi uzak bir sunucuya göndermeden doğrudan telefonunuzun içinde işler. Android işletim sistemi, root izni olmadan tüm cihaz trafiğini yerel bir çekirdeğe yönlendirebilmek için yalnızca yerleşik yerel tünel arayüzünü sunar; sistem onayı yalnızca bu yerel köprü içindir.
+
+**❓ Cihazımın şarjını veya işlemcisini yorar mı?**
+- Hayır. Arka plandaki çekirdek tamamen olay odaklı çalışır; veri akışı yokken masaüstünde işlemci tüketimi **%0,01**'in altına, Android çekirdeğinde ise **%0,0** seviyesine iner. Android'de arayüz kapatıldığında yalnızca yaklaşık **27,8 MB** bellek kullanan izole çekirdek çalışır ve cihazın derin uyku düzenini engellemez.
 
 **❓ Kafe, otel ve okul gibi ortak Wi-Fi ağlarında çalışır mı?**
 - Evet. Standart DNS portlarının veya popüler DNS IP'lerinin engellendiği ortak ağlarda OpenGate alternatif şifreli DoH kanallarını otomatik olarak devreye sokarak bağlantıyı kurar.
@@ -109,7 +124,7 @@ OpenGate, Apple tarafından güvenlik taramalarından geçirilmiş ve onaylanmı
 **❓ Bankacılık siteleri gibi bazı adreslerin OpenGate'ten geçmesini istemiyorsam ne yapmalıyım?**
 - **Ayarlar → İstisnalar** bölümünden ilgili alan adını, örneğin `garantibbva.com.tr` şeklinde eklemeniz yeterlidir. Bu adreslere giden trafik doğrudan normal ağınız üzerinden iletilir.
 
-**❓ Aynı ağdaki telefonumda veya diğer cihazlarımda kullanabilir miyim?**
+**❓ Aynı ağdaki diğer cihazlarımda kullanabilir miyim?**
 - Evet. Ayarlardan **Proxy Yayın İstasyonu** seçeneğini açın ve ekranda gösterilen yerel IP ile port bilgisini diğer cihazınızın Wi-Fi proxy ayarlarına girin.
 
 **❓ Verilerim veya girdiğim siteler kayıt altına alınıyor mu?**
@@ -134,7 +149,7 @@ Bu yazılım kapalı kaynaklı bir projedir. Kullanım koşullarının tamamı i
 </p><br>
 
 <p align="center">
-  <a href="https://ozkantanrikulu.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Powered%20by-OZKAN%20TANRIKULU-7c3aed?style=plastic" alt="Powered by OZKAN TANRIKULU"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/version-1.1-e94560?style=plastic" alt="Version"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/Windows-10%2F11-0078d7?style=plastic&logo=windows" alt="Windows"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/macOS-14.0+%20Apple%20Silicon-000000?style=plastic&logo=apple&logoColor=white" alt="macOS"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Proprietary-9b59b6?style=plastic" alt="License"></a>
+  <a href="https://ozkantanrikulu.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Powered%20by-OZKAN%20TANRIKULU-7c3aed?style=plastic" alt="Powered by OZKAN TANRIKULU"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/version-1.2-e94560?style=plastic" alt="Version"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/Windows-10%2F11-0078d7?style=plastic&logo=windows" alt="Windows"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/macOS-14.0+%20Apple%20Silicon-000000?style=plastic&logo=apple&logoColor=white" alt="macOS"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/releases"><img src="https://img.shields.io/badge/Android-7.0+-3DDC84?style=plastic&logo=android&logoColor=white" alt="Android"></a>&nbsp;&nbsp;<a href="https://github.com/lastparody/opengate/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Proprietary-9b59b6?style=plastic" alt="License"></a>
 </p>
 
 <p align="center">
@@ -145,9 +160,9 @@ Bu yazılım kapalı kaynaklı bir projedir. Kullanım koşullarının tamamı i
 
 ## What is OpenGate?
 
-**OpenGate** is a native desktop application for **Windows** and **macOS** built to bypass ISP Deep Packet Inspection restrictions and DNS censorship effortlessly.
+**OpenGate** is a native DPI bypass application for **Windows**, **macOS**, and **Android** built to overcome ISP Deep Packet Inspection restrictions and DNS censorship effortlessly.
 
-Unlike traditional VPNs, OpenGate never routes your traffic through remote third-party servers. Everything runs locally on your own machine through a lightweight, high-performance Go engine, delivering **zero bandwidth throttling, no added server latency, no kernel drivers or administrator privileges required**, and a clean one-click interface anyone can use.
+Unlike traditional VPNs, OpenGate never routes your traffic through remote third-party servers. Everything runs locally on your own device through a lightweight, high-performance Go engine, delivering **zero bandwidth throttling, no added server latency, no root, kernel drivers, or administrator privileges required**, and a clean one-click interface anyone can use.
 
 ---
 
@@ -156,10 +171,11 @@ Unlike traditional VPNs, OpenGate never routes your traffic through remote third
 - **Multi-Layered DPI Bypass for HTTPS and HTTP** — Neutralizes hostname and packet inspection across both encrypted HTTPS and plain HTTP connections using adaptive packet and TLS record splitting.
 - **Smart Per-Site Caching** — Automatically discovers and remembers the fastest working bypass method for each domain so subsequent tabs open instantly.
 - **Block-Resistant DNS-over-HTTPS** — Encrypts all DNS lookups over HTTPS. Even on restrictive public, cafe, hotel, or campus Wi-Fi networks that block popular DNS IPs, OpenGate automatically fails over to reachable encrypted DoH endpoints without ever leaking unencrypted DNS queries.
-- **Driverless & Anti-Cheat Friendly** — Operates purely in user space without installing virtual adapters or kernel drivers.
+- **Driverless & Rootless Architecture** — Runs purely in user space on desktop without virtual adapters or kernel drivers, avoiding conflicts with game anti-cheat systems, and operates through a rootless local tunnel on Android.
+- **Isolated Low-Power Mobile Architecture** — On Android, the interface and bypass core run in two separate system processes. Swiping the app away from Recents frees the interface from memory completely while the lean core keeps running uninterrupted, with zero periodic polling and one-tap Quick Settings control.
 - **Exceptions** — Exclude banking portals, local intranets, or specific domains and IP addresses so they connect directly without passing through OpenGate.
-- **Seamless Network Switching & Crash Recovery** — Backs up your existing proxy configuration and restores it cleanly on exit. A zero-CPU safety guard automatically restores network settings even after an unexpected shutdown, while adapting smoothly to Wi-Fi, Hotspot, and sleep/wake transitions.
-- **Proxy Broadcast Station** — Share DPI protection with phones, tablets, smart TVs, and consoles on the same local network.
+- **Seamless Network Switching & Crash Recovery** — On desktop, backs up your existing proxy configuration and restores it cleanly on exit even after an unexpected shutdown; across all platforms, adapts immediately to Wi-Fi, cellular, Hotspot, and sleep/wake transitions.
+- **Proxy Broadcast Station** — Turn your device into a local gateway to share DPI protection with phones, tablets, computers, smart TVs, and consoles on the same Wi-Fi network.
 - **Multi-Language Interface** — Available in English, Turkish, German, French, and Spanish.
 
 ---
@@ -170,9 +186,9 @@ OpenGate is engineered for minimal system footprint and continuous background op
 
 | Metric | Value |
 |--------|-------|
-| Idle CPU Usage | <0.1% |
-| Memory Footprint | Bounded, self-cleaning caches with zero memory bloat |
-| Battery Impact | Negligible, event-driven idle architecture |
+| Idle CPU Usage | `<0.1%` on desktop, `0.0%` on Android background core |
+| Memory Footprint | Bounded, self-cleaning caches on desktop; `~27.8 MB` total memory and `0 KB` graphics footprint for the Android core |
+| Battery Impact | Negligible, event-driven idle architecture with zero periodic polling or persistent wakelocks |
 | Download & Streaming Speed | 100% full line speed with no bandwidth cap |
 | Initial Handshake Overhead | +10–100 ms on initial handshake only |
 
@@ -195,14 +211,22 @@ OpenGate is signed and **Apple Notarized** for verified security on macOS.
 2. Run the downloaded installer and complete the setup wizard.
 3. Launch **OpenGate** from your desktop shortcut or the Start Menu and start using it right away.
 
+### Android
+OpenGate for Android supports Android 7.0 and later.
+
+1. Download the latest **OpenGate-v1.2-android.apk** from the [Releases](https://github.com/lastparody/opengate/releases) page.
+2. Tap the downloaded `.apk` file and allow installation if prompted by Android.
+3. Open OpenGate and tap the shield button on the home screen.
+
 ---
 
 ## How to Use
 
 1. Launch **OpenGate**.
-2. Click the **shield icon** to activate protection.
+2. Tap or click the **shield icon** to activate protection.
 3. Once the icon turns green, encrypted DNS and DPI bypass are active.
-4. Click the shield icon again anytime to disconnect and automatically restore your original network settings.
+4. Tap or click the shield icon again anytime to disconnect and automatically restore your original network settings.
+5. On Android, add the **Quick Settings** tile to toggle protection with a single tap without opening the app.
 
 ---
 
@@ -210,16 +234,18 @@ OpenGate is signed and **Apple Notarized** for verified security on macOS.
 
 | Setting | Description |
 |---------|-------------|
-| **Local Network Gateway** | Local IP address bound by the bypass core, default `127.0.0.1` |
+| **Local Network Gateway** | Local IP address bound by the bypass core, default `127.0.0.1` — editable on desktop |
 | **Connection Port** | Local port used by the bypass core, default `9090` |
-| **Secure DNS DoH** | Encrypts DNS queries over HTTPS; defaults to Cloudflare DoH with built-in presets and custom URL support |
+| **Secure DNS DoH** | Encrypts DNS queries over HTTPS; defaults to Cloudflare DoH with over 75 built-in presets and custom URL support |
 | **DNS Address** | Resolver IP used in standard DNS mode, default `8.8.8.8` |
 | **IPv4 Priority Access** | Locks DNS resolution to IPv4 for maximum connection stability |
-| **Network Scope Mode** | Switch between automatic **System-Wide** proxy mode and manual **Application-Based** mode |
+| **Network Scope Mode** | Switch between automatic **System-Wide** mode and manual **Application-Based** mode |
 | **Exceptions** | Domains and IP addresses that bypass OpenGate and connect directly |
 | **Proxy Broadcast Station** | Share OpenGate protection with other devices on your local network |
-| **Launch at Login** | Automatically launch OpenGate when you sign in |
-| **Activate on Startup** | Automatically connect the protection core when the app opens |
+| **Launch at Login** | Automatically launch OpenGate when you sign in on desktop |
+| **Activate on Startup** | Automatically connect the protection core when the app or device starts |
+| **Status Bar Notification** | Controls visibility of the status bar notification row while protection is active on Android |
+| **Battery Optimization Exemption** | Opens Android's battery settings to prevent system power management from terminating the background bypass core |
 
 ---
 
@@ -228,8 +254,11 @@ OpenGate is signed and **Apple Notarized** for verified security on macOS.
 **❓ Is OpenGate a VPN? Will it slow down my internet?**
 - No. OpenGate is not a VPN and does not route your traffic through external servers. Once a connection is established, all data transfers run directly at your full native internet speed.
 
+**❓ Why does the Android app request VPN permission on first launch?**
+- OpenGate is not a VPN service and never sends your traffic to any remote server; everything runs locally on your phone. Android requires its built-in local tunnel interface to route system-wide traffic without root access, and the system prompt is solely for that local bridge.
+
 **❓ Does it drain my battery or CPU?**
-- No. The Go engine is event-driven and sleeps when idle, keeping normal CPU usage below **0.01%** with bounded memory caches.
+- No. The Go engine is event-driven and sleeps when idle, keeping normal CPU usage below **0.01%** on desktop and at **0.0%** on the Android background core. When the Android interface is closed, only the isolated core stays active at roughly **27.8 MB** of memory without interfering with the device's deep sleep cycle.
 
 **❓ Does it work on cafe, hotel, and campus public Wi-Fi networks?**
 - Yes. OpenGate automatically routes around blocked DNS ports and blackholed DNS IPs using resilient encrypted DoH failover.
@@ -237,7 +266,7 @@ OpenGate is signed and **Apple Notarized** for verified security on macOS.
 **❓ Can I exclude specific websites like online banking?**
 - Yes. Add any domain or IP address under **Settings → Exceptions**, and traffic to those destinations will connect directly without filtering.
 
-**❓ Can I use it on my phone or other devices on the same Wi-Fi?**
+**❓ Can I use it on other devices on the same Wi-Fi?**
 - Yes. Enable **Proxy Broadcast Station** in Settings and enter the displayed local IP and port into the target device's manual Wi-Fi proxy configuration.
 
 **❓ Is my browsing traffic logged?**
