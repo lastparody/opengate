@@ -24,6 +24,31 @@ Klasik VPN servislerinin aksine trafiğinizi uzak bir sunucuya göndermez; tüm 
 
 ---
 
+## Ekran Görüntüleri
+
+### Masaüstü — macOS & Windows
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/desktop-home.png" width="260" alt="OpenGate Masaüstü Ana Ekran" />
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/desktop-settings-1.png" width="260" alt="OpenGate Masaüstü Ayarlar 1" />
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/desktop-settings-2.png" width="260" alt="OpenGate Masaüstü Ayarlar 2" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/desktop-settings-3.png" width="260" alt="OpenGate Masaüstü Ayarlar 3" />
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/desktop-dns.png" width="260" alt="OpenGate Masaüstü DNS Sağlayıcıları" />
+</p>
+
+### Android
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/android-home.png" width="235" alt="OpenGate Android Ana Ekran" />
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/android-settings-1.png" width="235" alt="OpenGate Android Ayarlar 1" />
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/android-settings-2.png" width="235" alt="OpenGate Android Ayarlar 2" />
+</p>
+
+---
+
 ## Öne Çıkan Özellikler
 
 - **HTTPS ve HTTP İçin Çok Katmanlı DPI Atlatma** — Akıllı paket ve kayıt parçalama yöntemleriyle hem şifreli HTTPS hem de standart HTTP bağlantılarındaki alan adı engellerini kaynağında etkisiz hale getirir.
@@ -163,6 +188,31 @@ Bu yazılım kapalı kaynaklı bir projedir. Kullanım koşullarının tamamı i
 **OpenGate** is a native DPI bypass application for **Windows**, **macOS**, and **Android** built to overcome ISP Deep Packet Inspection restrictions and DNS censorship effortlessly.
 
 Unlike traditional VPNs, OpenGate never routes your traffic through remote third-party servers. Everything runs locally on your own device through a lightweight, high-performance Go engine, delivering **zero bandwidth throttling, no added server latency, no root, kernel drivers, or administrator privileges required**, and a clean one-click interface anyone can use.
+
+---
+
+## Screenshots
+
+### Desktop — macOS & Windows
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/desktop-home.png" width="260" alt="OpenGate Desktop Home" />
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/desktop-settings-1.png" width="260" alt="OpenGate Desktop Settings 1" />
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/desktop-settings-2.png" width="260" alt="OpenGate Desktop Settings 2" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/desktop-settings-3.png" width="260" alt="OpenGate Desktop Settings 3" />
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/desktop-dns.png" width="260" alt="OpenGate Desktop DNS Providers" />
+</p>
+
+### Android
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/android-home.png" width="235" alt="OpenGate Android Home" />
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/android-settings-1.png" width="235" alt="OpenGate Android Settings 1" />
+  <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/android-settings-2.png" width="235" alt="OpenGate Android Settings 2" />
+</p>
 
 ---
 
