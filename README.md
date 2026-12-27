@@ -26,7 +26,7 @@ Klasik VPN servislerinin aksine trafiğinizi uzak bir sunucuya göndermez; tüm 
 
 ## Ekran Görüntüleri
 
-### Masaüstü — macOS & Windows
+### macOS & Windows
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/desktop-home.png" width="260" alt="OpenGate Masaüstü Ana Ekran" />
@@ -193,7 +193,7 @@ Unlike traditional VPNs, OpenGate never routes your traffic through remote third
 
 ## Screenshots
 
-### Desktop — macOS & Windows
+### macOS & Windows
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/lastparody/OPENGATE/main/.github/images/desktop-home.png" width="260" alt="OpenGate Desktop Home" />
